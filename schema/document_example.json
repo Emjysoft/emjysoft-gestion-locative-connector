@@ -1,0 +1,14 @@
+[
+    {
+        "owner_uuid": "11111111-aaaa-2222-bbbb-333333333333",
+        "owner_name": "Owner Example LLC",
+        "property_uuid": "44444444-cccc-5555-dddd-666666666666",
+        "property_name": "Sample Apartment 101",
+        "lease_uuid": "77777777-eeee-8888-ffff-999999999999",
+        "lease_tenant_contact": "John Doe\r\n123 Example Street\r\n12345 CityTown",
+        "document_type": "rent_call",
+        "document_period_start": "2025-01-01",
+        "document_period_end": "2025-01-31",
+        "document_content_base64": "JVBERi0xLjQKJeLjz9MNCjEgMCBvYmoKPDwv..." 
+    }
+]
